@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تواصل مع حلويات ومرطبات السهل الأخضر في بابل - الهاشمية.">
+  <title>اتصل بنا | حلويات ومرطبات السهل الأخضر</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">🌿 السهل الأخضر</a>
+      <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html" class="active">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>اتصل بنا</h1>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="container contact-grid">
+
+        <form id="contactForm" novalidate>
+          <h2>أرسل لنا رسالة</h2>
+
+          <label for="name">الاسم الكامل</label>
+          <input type="text" id="name" name="name" placeholder="اكتب اسمك">
+
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" name="email" placeholder="example@email.com">
+
+          <label for="subject">الموضوع</label>
+          <input type="text" id="subject" name="subject" placeholder="موضوع الرسالة">
+
+          <label for="message">الرسالة</label>
+          <textarea id="message" name="message" rows="5" placeholder="اكتب رسالتك هنا..."></textarea>
+
+          <button type="submit" class="btn">إرسال</button>
+          <p id="formMessage" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-info">
+          <h2>معلومات التواصل</h2>
+          <p><strong>📍 العنوان:</strong> بابل — الهاشمية — قرب المستشفى.</p>
+          <p><strong>📞 الهاتف:</strong> <a href="tel:+9647751110033" class="phone-number">0775 111 0033</a></p>
+          <p><strong>🕒 أوقات العمل:</strong> يومياً: 8:15 ص – 1:00 ص</p>
+          <p>يسعدنا استقبال طلبات المناسبات والاستفسارات في أي وقت خلال ساعات العمل.</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>السهل الأخضر</h3>
+        <p>حلويات ومرطبات في بابل، العراق.</p>
+      </div>
+      <div>
+        <h3>روابط سريعة</h3>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>معلومات التواصل</h3>
+        <p>📞 <a href="tel:+9647751110033" class="phone-number">0775 111 0033</a></p>
+        <p>📍 بابل — الهاشمية — قرب المستشفى.</p>
+        <p>🕒 يومياً: 8:15 ص – 1:00 ص</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 حلويات ومرطبات السهل الأخضر — مشروع طلابي.</p>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="العودة إلى الأعلى">↑</button>
+
+  <script src="look.js"></script>
+</body>
+</html>
